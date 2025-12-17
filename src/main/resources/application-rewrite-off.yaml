@@ -1,0 +1,6 @@
+spring:
+  config:
+    activate:
+      on-profile: rewrite-off
+  datasource:
+    url: jdbc:postgresql://localhost:5432/db

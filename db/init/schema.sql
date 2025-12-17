@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS demo_users (
+  id  BIGSERIAL PRIMARY KEY,
+  name TEXT NOT NULL,
+  age  INT NOT NULL
+);
